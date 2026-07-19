@@ -71,7 +71,7 @@ Proyecto desarrollado en el ciclo 2025-1 (Desarrollo Web Avanzado) por:
 |---|---|---|
 | Andrés Quiliche Castro | Líder del Proyecto | [@23-Andres-QC](https://github.com/23-Andres-QC) |
 | Eduardo Vergara Morales | Frontend Lead | [@eduvm107](https://github.com/eduvm107) |
-| Alex Perales Ramos | UI/UX Developer | [@Alex-Perales](https://github.com/Alex-Perales) |
+| Alex Perales Maldonado | UI/UX Developer | [@Alex-Perales](https://github.com/Alex-Perales) |
 | Jehu Salazar Cruz | Developer | [@Jehu-Salazar](https://github.com/Jehu-Salazar) |
 | Glem Ramos Castillo | Backend Support | [@glemrc](https://github.com/glemrc) |
 
