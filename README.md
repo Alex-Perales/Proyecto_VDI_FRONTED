@@ -1,110 +1,80 @@
-👥 Autor(es):
+# Proyecto VDI - Frontend
 
--Quiliche Castro, Andrés (Líder del Proyecto) - @23-Andres-QC
--Vergara Morales, Eduardo (Frontend Lead) - @eduvm107
--Perales Ramos, Alex (UI/UX Developer) - @Alexper7
--Salazar Cruz, Jehu (Developer) - @Jehu-Salazar
--Ramos Castillo, Glem (Backend Support) - @glemrc
-📅 Ciclo: 2025-1 (Desarrollo Web Avanzado)
+Sistema web para la gestión y visualización de datos académicos del **Vicerrectorado de Investigación**. Permite el registro, importación y gestión de revistas académicas, listas cerradas de profesores, y generación de reportes estadísticos. Incluye autenticación completa, un ChatBot interactivo con FAQ, e importación/exportación de datos en múltiples formatos.
 
-📖 Descripción: Sistema web integral para la gestión y visualización de datos académicos del Vicerrectorado de Investigación. La plataforma permite el registro, importación y gestión de revistas académicas, listas cerradas de profesores, y generación de reportes estadísticos. Incluye un sistema de autenticación robusto, ChatBot interactivo con FAQ, y funcionalidades completas de importación/exportación de datos en múltiples formatos. El sistema está diseñado con una interfaz moderna y responsiva que se adapta a todos los dispositivos.
+![Vue.js](https://img.shields.io/badge/Vue.js-3-42b883?logo=vue.js&logoColor=white)
+![Quasar](https://img.shields.io/badge/Quasar-2-1976D2?logo=quasar&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Bundler-646CFF?logo=vite&logoColor=white)
 
-🎯 Objetivos:
+## Vista previa
 
-Desarrollar una plataforma web moderna que facilite la gestión integral de datos académicos y de investigación
-Implementar un sistema de visualización avanzado para reportes y estadísticas institucionales
-Crear herramientas de importación/exportación eficientes para el manejo masivo de datos
-Establecer un sistema de autenticación seguro con recuperación de contraseñas por correo electrónico
-Proporcionar una interfaz intuitiva con ChatBot de soporte y FAQ para usuarios
-Garantizar diseño responsivo optimizado para dispositivos móviles, tablets y desktop
-🛠️ Tecnologías utilizadas:
+![Pantalla principal](docs/screenshot-home.png)
 
-Vue.js 3 (Frontend): Framework principal para el desarrollo de la interfaz de usuario (92.3% del código)
-Quasar Framework: Biblioteca de componentes UI para Vue.js, garantizando diseño Material Design
-JavaScript ES6+: Lógica de aplicación y funcionalidades interactivas (5.9% del código)
-CSS3 Moderno: Estilos avanzados con flexbox, grid y animaciones (1.4% del código)
-HTML5: Estructura semántica de la aplicación (0.4% del código)
-Node.js: Entorno de ejecución para herramientas de desarrollo
-Git y GitHub: Control de versiones distribuido y colaboración en equipo
-Email.js: Servicio de envío de correos para recuperación de contraseñas
-Visual Studio Code: IDE principal para desarrollo frontend
-GitHub Actions: CI/CD para automatización de despliegues
-Responsive Design: Adaptación automática a múltiples dispositivos
-🔗 Enlaces al repositorio y documentación:
+## Características
 
-Frontend Principal: https://github.com/23-Andres-QC/Proyecto_VDI_FRONTED
-Documentación del Proyecto: https://github.com/23-Andres-QC/ProyectoFinalWEB
-Pull Requests: 49 completados exitosamente
-Commits: 100+ commits bien documentados
-Estado: ✅ PROYECTO COMPLETADO (4 Julio 2025)
-📊 Estadísticas del Proyecto:
+- ✅ Sistema de autenticación completo (login, registro, recuperación de contraseña)
+- ✅ Gestión de revistas académicas (CRUD completo con validaciones)
+- ✅ Gestión de listas cerradas de profesores (importación masiva e individual)
+- ✅ Sistema de reportes avanzado (visualización y exportación en múltiples formatos)
+- ✅ ChatBot interactivo con FAQ integrado
+- ✅ Importación/exportación de datos (Excel, CSV, PDF)
+- ✅ Diseño responsivo (móvil, tablet y desktop)
+- ✅ Tablas dinámicas (QTable de Quasar con paginación y filtros)
 
-Duración: 26 días (8 Jun - 4 Jul 2025)
-Colaboradores: 5 desarrolladores activos
-Pull Requests: 49 mergeados + 1 en review
-Líneas de código: Vue.js (92.3%), JavaScript (5.9%), CSS (1.4%), HTML (0.4%)
-Última actualización: 4 Jul 2025, 21:52:14 UTC
-🎨 Características Principales:
+## Tecnologías
 
-✅ Sistema de Autenticación Completo (Login, registro, recuperación de contraseña)
-✅ Gestión de Revistas Académicas (CRUD completo con validaciones)
-✅ Gestión de Listas Cerradas de Profesores (Importación masiva y individual)
-✅ Sistema de Reportes Avanzado (Visualización y exportación en múltiples formatos)
-✅ ChatBot Interactivo (Soporte 24/7 con sistema de FAQ integrado)
-✅ Importación/Exportación de Datos (Excel, CSV, PDF)
-✅ Diseño Responsivo (Optimizado para móviles, tablets y desktop)
-✅ Tablas Dinámicas (QTable de Quasar con paginación y filtros)
-✅ Iconografía Personalizada (SVG optimizados para redes sociales)
-✅ Animaciones Fluidas (Carga, transiciones y micro-interacciones)
-👨‍💻 Contribuciones por Desarrollador:
+- **Vue.js 3** — framework principal de la interfaz de usuario
+- **Quasar Framework** — componentes UI con diseño Material Design
+- **Vite** — bundler y entorno de desarrollo (`@quasar/app-vite`)
+- **Axios** — cliente HTTP para consumir la API
+- **jsPDF / xlsx** — exportación de reportes a PDF y Excel
 
-Eduardo Vergara (@eduvm107) - Frontend Lead [25% del proyecto]:
+## Requisitos previos
 
-Liderazgo técnico en desarrollo Vue.js
-Implementación completa del sistema de tablas con QTable
-Unificación del diseño UX/UI en toda la aplicación
-Sistema de importación/exportación de datos
-Diseño responsivo y optimización de rendimiento
-Pull Requests destacados: #47 (Unificar diseño tablas), #43 (Mejoras generales)
-Andrés Quiliche (@23-Andres-QC) - Project Lead [25% del proyecto]:
+- Node.js (ver versiones soportadas en `package.json` → `engines`)
+- Backend de la API corriendo (por defecto en `http://localhost:5009`)
 
-Gestión y coordinación del proyecto
-Sistema de reportes y visualización de datos
-Gestión de revistas académicas
-Supervisión de calidad de código
-Merge final: PR #49 (4 Jul 2025, 21:52 UTC)
-Alex Perales (@Alexper7) - UI/UX Developer [20% del proyecto]:
+## Instalación y ejecución
 
-Diseño visual y experiencia de usuario
-Iconos SVG personalizados
-Optimización de navegación y layout
-Eliminación de bordes en imágenes de perfil
-Jehu Salazar (@Jehu-Salazar) - Developer [20% del proyecto]:
+```bash
+# Instalar dependencias
+npm install
 
-ChatBot interactivo con FAQ
-Funcionalidades de scroll y expandir/colapsar
-Animaciones de carga y micro-interacciones
-Background personalizado del ChatBot
-Glem Ramos (@glemrc) - Backend Support [10% del proyecto]:
+# Levantar entorno de desarrollo
+npm run dev
 
-Sistema de recuperación de contraseñas por email
-Integración con servicios de autenticación
-Soporte en funcionalidades backend
+# Compilar para producción
+npm run build
 
-🏆 Logros y Reconocimientos:
+# Lint y formato
+npm run lint
+npm run format
+```
 
-✅ Proyecto completado en tiempo récord (26 días)
-✅ Calidad de código excepcional (100+ commits documentados)
-✅ Trabajo en equipo sobresaliente (5 desarrolladores coordinados)
-✅ Implementación 100% de funcionalidades requeridas
-✅ Tecnología de vanguardia (Vue.js 3 + Quasar Framework)
-✅ Performance optimizada (Carga rápida y responsive)
-✅ Testing exitoso en múltiples dispositivos
-📈 Impacto del Proyecto:
+## Estructura del proyecto
 
-Modernización tecnológica del sistema de gestión académica
-Mejora significativa en la experiencia de usuario
-Automatización de procesos de importación/exportación
-Reducción de tiempo en generación de reportes
-Accesibilidad mejorada con ChatBot de soporte
-Escalabilidad garantizada para futuras funcionalidades
+```
+src/
+  boot/        # configuración inicial (axios, etc.)
+  components/  # componentes reutilizables
+  pages/       # vistas/páginas de la app
+  router/      # rutas de la aplicación
+public/        # assets estáticos
+docs/          # capturas y documentación visual
+```
+
+## Equipo
+
+Proyecto desarrollado en el ciclo 2025-1 (Desarrollo Web Avanzado) por:
+
+| Nombre | Rol | GitHub |
+|---|---|---|
+| Andrés Quiliche Castro | Líder del Proyecto | [@23-Andres-QC](https://github.com/23-Andres-QC) |
+| Eduardo Vergara Morales | Frontend Lead | [@eduvm107](https://github.com/eduvm107) |
+| Alex Perales Ramos | UI/UX Developer | [@Alex-Perales](https://github.com/Alex-Perales) |
+| Jehu Salazar Cruz | Developer | [@Jehu-Salazar](https://github.com/Jehu-Salazar) |
+| Glem Ramos Castillo | Backend Support | [@glemrc](https://github.com/glemrc) |
+
+## Enlaces
+
+- Repositorio original: [23-Andres-QC/Proyecto_VDI_FRONTED](https://github.com/23-Andres-QC/Proyecto_VDI_FRONTED)
